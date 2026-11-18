@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pennyocr",
+  "version": "1.0.0",
+  "description": "Extract text and Markdown from PDF and image documents with cost estimates and spending limits.",
+  "author": {
+    "name": "PennyOCR",
+    "url": "https://pennyocr.com/mcp/"
+  },
+  "homepage": "https://pennyocr.com/mcp/",
+  "repository": "https://github.com/imiraoui/pennyocr-mcp",
+  "license": "MIT",
+  "keywords": [
+    "pennyocr",
+    "ocr",
+    "pdf to markdown",
+    "document extraction",
+    "image to text"
+  ]
+}

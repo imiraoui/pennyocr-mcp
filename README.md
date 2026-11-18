@@ -17,7 +17,7 @@ with **exact cost reporting and hard spend caps**.
 }
 ```
 
-Keys are free (first 100 pages free) at [pennyocr.com/dashboard](https://pennyocr.com/dashboard/).
+Create an API key at [pennyocr.com/dashboard](https://pennyocr.com/dashboard/); see [current pricing](https://pennyocr.com/pricing.txt) for the free allowance and rates.
 Clients that can't set headers: `https://mcp.pennyocr.com/?key=pk_live_...`
 
 ## Tools
@@ -42,3 +42,8 @@ Agent onboarding: [pennyocr.com/llms.txt](https://pennyocr.com/llms.txt)
 ## Cursor plugin
 
 This repository includes a Cursor plugin manifest at `.cursor-plugin/plugin.json` and a plugin-specific `mcp.json`. In the plugin configuration, set `PENNYOCR_API_KEY` to your own API key from https://pennyocr.com/dashboard/. The repository contains only a variable placeholder, never a live key. Document reading uses your PennyOCR credits; use cost estimates and spend caps as appropriate. The separate `.mcp.json` uses Cursor environment-variable interpolation for direct MCP configuration.
+
+
+## Kiro Power
+
+The [`kiro-power`](./kiro-power/) folder contains the Kiro Power manifest, hosted MCP connection and usage skill. See its [setup guide](./kiro-power/README.md). [Privacy policy](https://pennyocr.com/privacy/) · [Support](https://pennyocr.com/).
