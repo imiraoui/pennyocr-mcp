@@ -1,5 +1,7 @@
 # 🪙 PennyOCR MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-imiraoui-pennyocr-mcp-dcc7baed/badge.svg)](https://www.tensorblock.co/mcp/servers/github-imiraoui-pennyocr-mcp-dcc7baed)
+
 A remote [Model Context Protocol](https://modelcontextprotocol.io) server that gives any agent
 document-reading eyes: PDFs and images by URL → markdown (tables preserved) or plain text,
 with **exact cost reporting and hard spend caps**.
